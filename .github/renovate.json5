@@ -14,7 +14,7 @@
     'auto-upgrade',
   ],
   dependencyDashboardAutoclose: true,
-  minimumReleaseAge: '3 days',
+  minimumReleaseAge: '1 month',
   enabledManagers: [
     'github-actions',
     'terraform',
