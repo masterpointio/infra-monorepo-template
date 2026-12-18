@@ -38,7 +38,7 @@ This approach ensures that:
 
 | Name | Version |
 |------|---------|
-| terraform | 1.13.3 |
+| terraform | 1.17.2 |
 | random | ~> 3.9.0 |
 
 ## Providers
